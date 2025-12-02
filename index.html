@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>PetShop - O cuidado que seu melhor amigo merece</title>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link rel="shortcut icon" href="./images/logo-pet.png" type="image/x-icon">
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <style>
+      .material-symbols-outlined {
+        font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+      }
+    </style>
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#2bee7c",
+              "footer-dark": "#0c3f21",
+              "background-light": "#f6f8f7",
+              "background-dark": "#102218",
+              "text-light": "#0d1b13",
+              "text-dark": "#e8f3ec",
+              "card-light": "#ffffff",
+              "card-dark": "#1a2c22",
+              "border-light": "#cfe7d9",
+              "border-dark": "#2c4033",
+            },
+            fontFamily: {
+              display: ["Plus Jakarta Sans", "sans-serif"],
+            },
+            borderRadius: {
+              DEFAULT: "0.25rem",
+              lg: "0.5rem",
+              xl: "0.75rem",
+              full: "9999px",
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+  <body
+    class="bg-background-light dark:bg-background-dark font-display text-text-light dark:text-text-dark max-w-[1024px] mx-auto"
+  >
+    <div
+      class="relative flex h-auto min-h-screen flex-col group/design-root overflow-x-hidden"
+    >
+      <!-- TopNavBar -->
+      <header
+        class="sticky top-0 z-50 flex items-center justify-between whitespace-nowrap border-b border-solid border-border-light dark:border-border-dark px-4 sm:px-10 py-3 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm"
+        id="inicio"
+      >
+        <div
+          class="flex items-center gap-4 text-text-light dark:text-text-dark"
+        >
+          <div class="size-6 text-primary">
+            <img src="./images/logo-pet.png" alt="logo-petshop" class="w-8 h-auto"/>
+          </div>
+          <h2 class="text-lg font-bold leading-tight tracking-[-0.015em]">
+            PetShop
+          </h2>
+        </div>
+        <div class="hidden lg:flex flex-1 justify-end items-center gap-8">
+          <nav class="flex items-center gap-9">
+            <a
+              class="text-sm font-medium leading-normal hover:text-primary transition-colors"
+              href="#inicio"
+              >Início</a
+            >
+            <a
+              class="text-sm font-medium leading-normal hover:text-primary transition-colors"
+              href="#servicos"
+              >Serviços</a
+            >
+            <a
+              class="text-sm font-medium leading-normal hover:text-primary transition-colors"
+              href="#depoimentos"
+              >Depoimentos</a
+            >
+            <a
+              class="text-sm font-medium leading-normal hover:text-primary transition-colors"
+              href="#localizacao"
+              >Localização</a
+            >
+            <a
+              class="text-sm font-medium leading-normal hover:text-primary transition-colors"
+              href="#contato"
+              >Contato</a
+            >
+          </nav>
+          <!-- <button
+            class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-text-light text-sm font-bold leading-normal tracking-[0.015em] hover:opacity-90 transition-opacity"
+          >
+            <span class="truncate">Español</span>
+          </button> -->
+        </div>
+        <button class="lg:hidden p-2 rounded-lg hover:bg-primary/20">
+          <span class="material-symbols-outlined">menu</span>
+        </button>
+      </header>
+      <main class="flex-1">
+        <!-- HeroSection -->
+        <section class="p-4 sm:p-6 lg:p-8">
+          <div class="container mx-auto max-w-5xl">
+            <div
+              class="flex min-h-[60vh] sm:min-h-[70vh] flex-col gap-6 bg-cover bg-center bg-no-repeat rounded-xl items-start justify-end px-6 pb-10 sm:px-10"
+              data-alt="Imagem de um cachorro e um gato felizes brincando em um fundo desfocado de um parque ensolarado"
+              style="
+                background-image: linear-gradient(
+                    rgba(0, 0, 0, 0.1) 0%,
+                    rgba(0, 0, 0, 0.4) 100%
+                  ),
+                  url('./images/hero-pet.jpg');
+              "
+            >
+              <div class="flex flex-col gap-2 text-left max-w-xl">
+                <h1
+                  class="text-white text-4xl font-black leading-tight tracking-[-0.033em] sm:text-5xl"
+                >
+                  O cuidado que seu melhor amigo merece.
+                </h1>
+                <h2
+                  class="text-white text-base font-normal leading-normal sm:text-lg"
+                >
+                  Nossa paixão e profissionalismo garantem o melhor para o seu
+                  pet. Cuidamos com carinho e dedicação.
+                </h2>
+              </div>
+              <button
+                class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-5 bg-primary text-text-light text-base font-bold leading-normal tracking-[0.015em] hover:opacity-90 transition-opacity"
+              >
+                <span class="truncate">Agende seu Horário </span>
+                <span class="truncate"
+                  ><img
+                    src="./images/whats.svg"
+                    alt="logo-whatsapp"
+                    class="p-2 h-8 w-auto"
+                /></span>
+              </button>
+            </div>
+          </div>
+        </section>
+        <!-- Services Section -->
+        <section class="py-12 sm:py-16" id="servicos">
+          <div class="container mx-auto max-w-5xl px-4">
+            <h2
+              class="text-text-light dark:text-text-dark text-3xl font-bold leading-tight tracking-[-0.015em] px-4 pb-6"
+            >
+              Nossos Serviços
+            </h2>
+            <div
+              class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6"
+            >
+              <div
+                class="flex flex-1 flex-col gap-3 rounded-xl border border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark p-6 text-center items-center"
+              >
+                <div class="text-primary">
+                  <span class="material-symbols-outlined !text-4xl"
+                    >shower</span
+                  >
+                </div>
+                <div class="flex flex-col gap-1">
+                  <h3
+                    class="text-text-light dark:text-text-dark text-lg font-bold leading-tight"
+                  >
+                    Banho e Tosa
+                  </h3>
+                  <p
+                    class="text-gray-600 dark:text-gray-400 text-sm font-normal leading-normal"
+                  >
+                    Deixe seu pet limpo e cheiroso com nossos profissionais.
+                  </p>
+                </div>
+              </div>
+              <div
+                class="flex flex-1 flex-col gap-3 rounded-xl border border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark p-6 text-center items-center"
+              >
+                <div class="text-primary">
+                  <span class="material-symbols-outlined !text-4xl"
+                    >stethoscope</span
+                  >
+                </div>
+                <div class="flex flex-col gap-1">
+                  <h3
+                    class="text-text-light dark:text-text-dark text-lg font-bold leading-tight"
+                  >
+                    Consultas Veterinárias
+                  </h3>
+                  <p
+                    class="text-gray-600 dark:text-gray-400 text-sm font-normal leading-normal"
+                  >
+                    Saúde e bem-estar com nossa equipe de veterinários.
+                  </p>
+                </div>
+              </div>
+              <div
+                class="flex flex-1 flex-col gap-3 rounded-xl border border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark p-6 text-center items-center"
+              >
+                <div class="text-primary">
+                  <span class="material-symbols-outlined !text-4xl"
+                    >pet_supplies</span
+                  >
+                </div>
+                <div class="flex flex-col gap-1">
+                  <h3
+                    class="text-text-light dark:text-text-dark text-lg font-bold leading-tight"
+                  >
+                    Hotel para Pets
+                  </h3>
+                  <p
+                    class="text-gray-600 dark:text-gray-400 text-sm font-normal leading-normal"
+                  >
+                    Um lugar seguro e divertido para seu amigo enquanto você
+                    viaja.
+                  </p>
+                </div>
+              </div>
+              <div
+                class="flex flex-1 flex-col gap-3 rounded-xl border border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark p-6 text-center items-center"
+              >
+                <div class="text-primary">
+                  <span class="material-symbols-outlined !text-4xl"
+                    >child_care</span
+                  >
+                </div>
+                <div class="flex flex-col gap-1">
+                  <h3
+                    class="text-text-light dark:text-text-dark text-lg font-bold leading-tight"
+                  >
+                    Creche e Day Care
+                  </h3>
+                  <p
+                    class="text-gray-600 dark:text-gray-400 text-sm font-normal leading-normal"
+                  >
+                    Muita diversão e socialização para seu pet durante o dia.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <!-- Testimonials Section -->
+        <section
+          class="py-12 sm:py-16 bg-background-light dark:bg-background-dark"
+          id="depoimentos"
+        >
+          <div class="container mx-auto max-w-5xl px-4" id="testemunhos">
+            <h2
+              class="text-text-light dark:text-text-dark text-3xl font-bold leading-tight tracking-[-0.015em] px-4 pb-6 text-center"
+            >
+              O que nossos clientes dizem
+            </h2>
+            <div class="relative flex items-center justify-center w-full gap-2">
+              <button
+                class="absolute left-0 top-1/2 -translate-y-1/2 p-2 rounded-full bg-card-light dark:bg-card-dark shadow-md hover:bg-primary/20 transition-colors flex-shrink-0 z-10"
+              >
+                <span class="material-symbols-outlined">chevron_left</span> 
+              </button>
+              <div class="flex overflow-hidden w-full">
+                <div class="flex transition-transform duration-300 min-w-full">
+                  <div class="w-full flex-shrink-0">
+                    <div id="card-testemunho"
+                      class="bg-card-light dark:bg-card-dark p-8 rounded-xl border border-border-light dark:border-border-dark flex flex-col items-center text-center"
+                    >
+                      <img
+                        class="w-20 h-20 rounded-full object-cover mb-4"
+                        data-alt="Golden retriever feliz olhando para a câmera"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuDC4N_2ah8CjfjyLz1TosVXkjxDTWq0PwiOvycKH6PQ2KxaqypeKN0evfkYyroTC6480kYbWOrbeaPhEKn6RxDOF3uetIcujcTY_M06aMJf0Wy0g8BwC_JUYMBn_afAzvUS75W-56iIqgCrPPT1Np7RRThqMwGGtKZ0tfE6GT-avLDLt1taMCgWFMDk4i5Aie7QKkhja_iK0YY698JAXV6yXEPdv--uGLHlfaCEG1WapLtHQl83pVmd0ZleKQkkYogTKT_fzuoehf0"
+                      />
+                      <p class="text-gray-600 dark:text-gray-400 mb-4 italic">
+                        "O melhor tratamento que meu cachorro já recebeu! A
+                        equipe é super atenciosa e profissional. Recomendo de
+                        olhos fechados!"
+                      </p>
+                      <h4 class="font-bold text-text-light dark:text-text-dark">
+                        Ana Silva
+                      </h4>
+                      <p class="text-sm text-gray-500">Dona do Max</p>
+                    </div>
+                  </div>
+                  <div class="w-full flex-shrink-0">
+                    <div
+                      class="bg-card-light dark:bg-card-dark p-8 rounded-xl border border-border-light dark:border-border-dark flex flex-col items-center text-center"
+                    >
+                      <img
+                        class="w-20 h-20 rounded-full object-cover mb-4"
+                        data-alt="Gato siames"
+                        src="/images/gato.jpg"
+                      />
+                      <p class="text-gray-600 dark:text-gray-400 mb-4 italic">
+                        "Atendimento 1000%! A melhor equipe que já cuidou do meu Jê. Recomendo de
+                        olhos fechados! Foi a 1a vez que ele não se importou em tomar as vacinas"
+                      </p>
+                      <h4 class="font-bold text-text-light dark:text-text-dark">
+                        Luiza Mattos
+                      </h4>
+                      <p class="text-sm text-gray-500">Dona do Jê</p>
+                    </div>
+                  </div>
+                  <div class="w-full flex-shrink-0">
+                    <div
+                      class="bg-card-light dark:bg-card-dark p-8 rounded-xl border border-border-light dark:border-border-dark flex flex-col items-center text-center"
+                    >
+                      <img
+                        class="w-20 h-20 rounded-full object-cover mb-4"
+                        data-alt="Calopsita"
+                        src="/images/calopsita.jpg"
+                      />
+                      <p class="text-gray-600 dark:text-gray-400 mb-4 italic">
+                        "A melhor veterinaria da cidade... Sempre que preciso de algo pro Gru, sei onde vou encontrar"
+                      </p>
+                      <h4 class="font-bold text-text-light dark:text-text-dark">
+                        Carlos Arthur
+                      </h4>
+                      <p class="text-sm text-gray-500">Dono do Gru</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <button
+                class="absolute right-0 top-1/2 -translate-y-1/2 p-2 rounded-full bg-card-light dark:bg-card-dark shadow-md hover:bg-primary/20 transition-colors flex-shrink-0 z-10"
+              >
+                <span class="material-symbols-outlined">chevron_right</span>
+              </button>
+            </div>
+          </div>
+        </section>
+        <!-- Location Section -->
+        <section class="py-12 sm:py-16" id="localizacao">
+          <div class="container mx-auto w-full px-4 text-center">
+            <h2
+              class="text-text-light dark:text-text-dark text-3xl font-bold leading-tight tracking-[-0.015em] pb-6"
+            >
+              Onde nos encontrar
+            </h2>
+            <p class="text-gray-600 dark:text-gray-400 mb-8 max-w-2xl mx-auto">
+              Estamos localizados no coração da cidade, com fácil acesso e
+              estacionamento. Venha nos visitar!
+            </p>
+            <div
+              class="mapouter"
+              style="
+                position: relative;
+                text-align: right;
+                width: 90%;
+                height: auto;
+              "
+            >
+              <div
+                class="gmap_canvas"
+                style="
+                  overflow: hidden;
+                  background: none !important;
+                  width: 100%;
+                  height: 300px;
+                "
+              >
+                <iframe
+                  width="900px"
+                  height="450px"                  
+                  allowfullscreen=""
+                  loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade"
+                  src="https://www.google.com/maps/embed/v1/place?q=pet%20center%2C%20caxias%20do%20sul&key=AIzaSyBFw0Qbyq9zTFTd-tUY6dZWTgaQzuU17R8"
+                ></iframe>
+              </div>
+              <style>
+                .mapouter {
+                  position: relative;
+                  text-align: right;
+                  border-radius: 1rem;
+                  margin: 0 5%;
+                  min-height: 250px;
+                }
+                .gmap_canvas {
+                  overflow: hidden;
+                  background: none !important;
+                  min-height: 250px;
+                }
+                .gmap_canvas iframe {
+                  width: 100%;
+                  height: 100%;
+                }
+              </style>
+            </div>
+          </div>
+        </section>
+        <!-- Contact Section -->
+        <section
+          class="py-12 sm:py-16 bg-card-light dark:bg-card-dark"
+          id="contato"
+        >
+          <div class="container mx-auto max-w-5xl px-4 text-center">
+            <h2
+              class="text-text-light dark:text-text-dark text-3xl font-bold leading-tight tracking-[-0.015em] pb-6"
+            >
+              Fale Conosco
+            </h2>
+            <p class="text-gray-600 dark:text-gray-400 mb-8 max-w-2xl mx-auto">
+              Tem alguma dúvida ou quer agendar um horário? Entre em contato
+              conosco. Estamos prontos para ajudar!
+            </p>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+              <div class="flex flex-col items-center">
+                <span
+                  class="material-symbols-outlined text-primary !text-4xl mb-2"
+                  >call</span
+                >
+                <h4 class="font-bold text-lg">Telefone</h4>
+                <p class="text-gray-600 dark:text-gray-400">(54) 99999-8888</p>
+              </div>
+              <div class="flex flex-col items-center">
+                <span
+                  class="material-symbols-outlined text-primary !text-4xl mb-2"
+                  >mail</span
+                >
+                <h4 class="font-bold text-lg">E-mail</h4>
+                <p class="text-gray-600 dark:text-gray-400">
+                  contato@petshop.com.br
+                </p>
+              </div>
+              <div class="flex flex-col items-center">
+                <span
+                  class="material-symbols-outlined text-primary !text-4xl mb-2"
+                  >schedule</span
+                >
+                <h4 class="font-bold text-lg">Horário de Funcionamento</h4>
+                <p class="text-gray-600 dark:text-gray-400">
+                  Seg a Sex: 8h - 18h | Sáb: 8h - 12h
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+      <!-- Footer -->
+      <footer class="bg-footer-dark text-text-dark py-8">
+        <div class="container mx-auto max-w-5xl px-4 text-center">
+          <p class="text-sm">© 2025 PetShop. Todos os direitos reservados.</p>
+        </div>
+      </footer>
+    </div>
+    <script src="./script.js"></script>
+  </body>
+</html>
